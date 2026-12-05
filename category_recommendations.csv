@@ -1,0 +1,10 @@
+main_category,recommended_discount_band,suggested_ceiling_pct,median_demand,product_count
+Car&Motorbike,Insufficient data,,,0
+Computers&Accessories,20-40%,40.0,11960.0,64
+Electronics,0-20%,20.0,17415.0,47
+Health&PersonalCare,Insufficient data,,,0
+Home&Kitchen,0-20%,20.0,4716.0,65
+HomeImprovement,Insufficient data,,,0
+MusicalInstruments,Insufficient data,,,0
+OfficeProducts,0-20%,20.0,4426.0,23
+Toys&Games,Insufficient data,,,0

@@ -1,0 +1,10 @@
+main_category,product_count,median_discount,median_demand,average_rating,median_price
+HomeImprovement,2,57.5,4283.0,4.25,337.0
+Computers&Accessories,373,56.0,7317.0,4.154691689008043,399.0
+Health&PersonalCare,1,53.0,3663.0,4.0,899.0
+Electronics,490,52.0,9129.5,4.0777551020408165,1384.0
+MusicalInstruments,2,46.0,44441.0,3.9,638.0
+Car&Motorbike,1,42.0,1118.0,3.8,2339.0
+Home&Kitchen,447,42.0,2311.0,4.040715883668904,1199.0
+OfficeProducts,31,5.0,4426.0,4.309677419354839,178.0
+Toys&Games,1,0.0,15867.0,4.3,150.0
